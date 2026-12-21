@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Araç Analiz AI Suite</string>
+    <string name="history_tooltip">Oturum Geçmişi</string>
+    <string name="active_model_label">Aktif Yapay Zeka Modeli</string>
+    <string name="select_input_source">Girdi Kaynağı Seçin</string>
+    <string name="system_status_ready">Sistem Durumu: Modeller Hazır</string>
+    <string name="system_status_fallback">Sistem Durumu: Model Dosyası Bekleniyor</string>
+    <string name="source_live_camera_title">Canlı kamera</string>
+    <string name="source_live_camera_desc">Sürekli canlı analiz, isteğe bağlı MP4 kaydı</string>
+    <string name="source_take_photo_title">Fotoğraf çek</string>
+    <string name="source_take_photo_desc">Kamerayla anlık fotoğraf çek</string>
+    <string name="source_upload_image_title">Fotoğraf yükle</string>
+    <string name="source_upload_image_desc">Cihazdan tek bir fotoğraf seç</string>
+    <string name="clear_history_tooltip">Geçmişi Temizle</string>
+    <string name="empty_history_message">Bu oturumda henüz analiz yapılmadı.</string>
+    <string name="back_content_description">Geri</string>
+    <string name="camera_permission_title">Kamera İzni Gerekli</string>
+    <string name="camera_permission_message">Canlı analiz ve fotoğraf çekimi için kamera erişimine izin verin. Görüntüler cihazdan çıkmaz ve kaydedilmez.</string>
+    <string name="grant_permission">İzin Ver</string>
+</resources>

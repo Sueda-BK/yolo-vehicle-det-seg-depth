@@ -1,0 +1,8 @@
+{
+  "name": "Araç Analiz AI Suite",
+  "description": "Offline vehicle computer vision suite: Object Detection, 3-class Instance Segmentation and metric Depth Estimation from photo upload, photo capture and live camera, with nearest visible point distance per selected car and optional processed MP4 recording. No dataset or GT evaluation in app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
